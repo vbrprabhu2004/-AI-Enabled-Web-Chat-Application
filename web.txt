@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="2.4"
+         xmlns="http://java.sun.com/xml/ns/j2ee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://java.sun.com/xml/ns/j2ee
+http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd">
+
+  <servlet>
+    <servlet-name>abc</servlet-name>
+    <servlet-class>Servlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>abc</servlet-name>
+    <url-pattern>/welcome</url-pattern>
+  </servlet-mapping>
+</web-app>
+
+This code outline defines a deployment descriptor file named web.xml for a Java web application. It specifies how the web server should handle requests for a particular servlet.
+
+Functionality:
+
+This code outlines how the web server should handle requests:
+
+When the server receives a request for a path matching /welcome (e.g., http://localhost:8080/your-application/welcome),
+It locates the servlet-mapping section with url-pattern set to /welcome.
+It then identifies the corresponding servlet-name as "abc".
+Finally, the server retrieves the associated servlet-class ("Servlet") and creates an instance of that class to handle the request. This Servlet class is responsible for processing the request and generating a response.

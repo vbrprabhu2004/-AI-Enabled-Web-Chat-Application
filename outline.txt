@@ -1,0 +1,23 @@
+Servlet
+
+This Servlet acts as an intermediary between the user and the Azure OpenAI Chat API. It captures the user's message, sends it along with a system prompt for context to the API, receives the generated response, and displays it back to the user.
+
+
+Pom
+
+In summary, this code outlines a Maven project configuration that allows you to build and run a Java web application using Jetty during development. It also specifies the required libraries for the application, including the Java Servlet API and the Azure AI OpenAI library.
+We've added azure dependence as an extra.
+
+Web
+
+This code outline defines a deployment descriptor file named web.xml for a Java web application. It specifies how the web server should handle requests for a particular servlet.
+
+
+Azure
+
+It's a cloud computing platform provided by Microsoft that offers a wide range of services, including AI services.
+
+
+intro 
+
+An AI-powered chat application is a software application that leverages the power of artificial intelligence to engage in natural language conversations with users. It can provide information, answer questions, complete tasks, or simply offer companionship.
